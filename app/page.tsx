@@ -1,12 +1,22 @@
+"use client";
+
+import ChatWindow from "@/components/ChatWindow";
+import type { Message } from "@/lib/types";
+
+// Hard-coded demo messages — removed in T5 when real state takes over
+const DEMO_MESSAGES: Message[] = [
+  { id: "1", role: "user", text: "Hello! What can you do?" },
+  {
+    id: "2",
+    role: "assistant",
+    text: "I can answer questions, explain concepts, translate text, and more. Just ask!",
+  },
+];
+
 export default function Home() {
   return (
-    <main className="flex flex-1 items-center justify-center bg-zinc-50 px-4 py-12 font-sans text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
-      <div className="w-full max-w-md text-center">
-        <h1 className="text-2xl font-semibold tracking-tight">ChateeBotee</h1>
-        <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
-          MVP setup deployed. Chat UI coming soon.
-        </p>
-      </div>
+    <main className="flex flex-col flex-1 bg-zinc-50 dark:bg-zinc-950">
+      <ChatWindow messages={DEMO_MESSAGES} />
     </main>
   );
 }
