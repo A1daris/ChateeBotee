@@ -1,4 +1,4 @@
-import type { ChatInputMessage } from "@/lib/gemini";
+import type { ChatInputMessage } from "@/lib/claude";
 
 export const MAX_MESSAGES = 10;
 export const MAX_TEXT_LENGTH = 2000;
