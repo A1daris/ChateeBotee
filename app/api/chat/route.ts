@@ -3,7 +3,7 @@ import {
   AiTimeoutError,
   AiUnavailableError,
   generateChatReply,
-} from "@/lib/gemini";
+} from "@/lib/claude";
 import { validateChatRequest } from "@/lib/validate";
 
 type ErrorCode =

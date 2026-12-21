@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "ChateeBotee",
-  description: "Public web chat powered by Gemini",
+  description: "Public web chat powered by Claude",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

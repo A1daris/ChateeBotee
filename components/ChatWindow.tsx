@@ -80,7 +80,7 @@ export default function ChatWindow() {
       <div className="border-t border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 px-4 py-3 space-y-2">
         <MessageInput isLoading={isLoading} onSend={handleSend} />
         <p className="text-xs text-center text-zinc-400">
-          Messages are sent to Google&rsquo;s Gemini API. Don&rsquo;t enter
+          Messages are sent to Anthropic&rsquo;s Claude API. Don&rsquo;t enter
           personal data.
         </p>
       </div>
