@@ -3,11 +3,13 @@ import type { Message } from "@/lib/types";
 interface MessageListProps {
   messages: Message[];
   isLoading?: boolean;
+  error?: string | null;
 }
 
 export default function MessageList({
   messages,
   isLoading = false,
+  error = null,
 }: MessageListProps) {
   return (
     <div
@@ -43,6 +45,13 @@ export default function MessageList({
         <div className="flex justify-start">
           <div className="bg-zinc-100 dark:bg-zinc-800 rounded-2xl px-4 py-2 text-sm text-zinc-500">
             Thinking…
+          </div>
+        </div>
+      )}
+      {error && (
+        <div className="flex justify-start">
+          <div className="bg-red-50 dark:bg-red-950 border border-red-200 dark:border-red-800 text-red-700 dark:text-red-300 rounded-2xl px-4 py-2 text-sm">
+            {error}
           </div>
         </div>
       )}
